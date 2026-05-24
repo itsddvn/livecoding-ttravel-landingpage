@@ -1,0 +1,111 @@
+export const languages = {
+  vi: "VI",
+  en: "EN",
+} as const;
+
+export type Language = keyof typeof languages;
+
+export type Localized<T = string> = Record<Language, T>;
+
+export const ui = {
+  vi: {
+    nav: {
+      paths: "Nhu cầu",
+      tours: "Tour nổi bật",
+      why: "Vì sao chọn",
+      cases: "Case study",
+      faq: "FAQ",
+      quote: "Nhận báo giá",
+    },
+    cta: {
+      quote: "Nhận báo giá tour riêng",
+      facebook: "Nhắn Facebook",
+      zalo: "Chat Zalo",
+      call: "Gọi tư vấn",
+      tourQuote: "Nhận báo giá",
+      viewTours: "Xem tour nổi bật",
+    },
+    form: {
+      title: "Nhận tư vấn hành trình phù hợp",
+      eyebrow: "Báo giá trong thời gian sớm nhất",
+      description: "Gửi nhu cầu cơ bản, Ttravel sẽ phản hồi với lịch trình, khoảng giá và phương án phù hợp cho gia đình hoặc doanh nghiệp của bạn.",
+      fullName: "Họ và tên",
+      phone: "Số điện thoại/Zalo",
+      destination: "Điểm đến quan tâm",
+      guests: "Số lượng khách",
+      travelTime: "Thời gian dự kiến",
+      groupType: "Loại nhóm",
+      channel: "Kênh liên hệ",
+      selectPlaceholder: "Chọn một mục",
+      submit: "Tạo nội dung tư vấn",
+      submitting: "Đang chuẩn bị...",
+      privacy: "Thông tin chỉ dùng để tư vấn tour, không lưu trên website và không yêu cầu giấy tờ cá nhân ở bước này.",
+      fallbackTitle: "Nội dung tư vấn đã sẵn sàng",
+      fallbackCopy: "Nếu ứng dụng chat chưa mở tự động, hãy bấm kênh liên hệ hoặc sao chép nội dung bên dưới.",
+      errors: {
+        required: "Vui lòng nhập thông tin này.",
+        phone: "Vui lòng nhập số điện thoại/Zalo hợp lệ.",
+        guests: "Vui lòng nhập số khách lớn hơn 0.",
+      },
+    },
+    labels: {
+      from: "Từ",
+      duration: "Thời lượng",
+      placeholder: "Ảnh minh họa, cần thay bằng ảnh thật trước khi chạy quảng cáo quy mô lớn.",
+      previous: "Mục trước",
+      next: "Mục tiếp theo",
+      openMenu: "Mở menu",
+      closeMenu: "Đóng menu",
+    },
+  },
+  en: {
+    nav: {
+      paths: "Travel needs",
+      tours: "Featured tours",
+      why: "Why Ttravel",
+      cases: "Case studies",
+      faq: "FAQ",
+      quote: "Get a quote",
+    },
+    cta: {
+      quote: "Get a custom tour quote",
+      facebook: "Message Facebook",
+      zalo: "Chat on Zalo",
+      call: "Call consultant",
+      tourQuote: "Request quote",
+      viewTours: "View featured tours",
+    },
+    form: {
+      title: "Get a trip plan that fits your group",
+      eyebrow: "Fast quotation support",
+      description: "Share the essentials and Ttravel will respond with itinerary direction, reference budget and the right service setup for your family or company.",
+      fullName: "Full name",
+      phone: "Phone/Zalo",
+      destination: "Destination of interest",
+      guests: "Number of guests",
+      travelTime: "Expected travel time",
+      groupType: "Group type",
+      channel: "Contact channel",
+      selectPlaceholder: "Choose an option",
+      submit: "Prepare consultation message",
+      submitting: "Preparing...",
+      privacy: "Your details are used only for tour consultation, are not stored on this website and no personal documents are requested at this step.",
+      fallbackTitle: "Your consultation message is ready",
+      fallbackCopy: "If chat did not open automatically, choose a contact channel or copy the message below.",
+      errors: {
+        required: "Please complete this field.",
+        phone: "Please enter a valid phone/Zalo number.",
+        guests: "Please enter a guest count greater than 0.",
+      },
+    },
+    labels: {
+      from: "From",
+      duration: "Duration",
+      placeholder: "Illustrative photo. Replace with real trip imagery before major ad spend.",
+      previous: "Previous item",
+      next: "Next item",
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+    },
+  },
+} as const;

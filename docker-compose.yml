@@ -1,0 +1,6 @@
+services:
+  ttravel-web:
+    build: .
+    ports:
+      - "22:80"
+    restart: unless-stopped
